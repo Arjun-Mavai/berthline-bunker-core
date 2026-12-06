@@ -1,3 +1,8 @@
+
+# Berthline Bunker Core
+
+Maritime berth scheduling, vessel turnaround metering, and bunker fuel pool ledger built with Next.js and TypeScript.
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
